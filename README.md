@@ -1,4 +1,4 @@
-# CensorMe! v3 — Media Composer
+# rearrangerx! (media composer)
 
 Telegram bot untuk menyusun media sebelum dipublikasikan ulang. Menggunakan native Telegram Spoiler, inline keyboard, dan SQLite.
 
